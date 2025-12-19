@@ -7,7 +7,7 @@ import plugandplay from "../../Images/plug-and-play-tech-center-vector-logo-smal
 import binance from "../../Images/binance.png";
 import notch from "../../Images/Notch.png";
 
-const logos = [notch, paddle, workmotion, plugandplay, binance];
+const logos = [notch, paddle, workmotion, plugandplay, binance,notch, paddle, workmotion, plugandplay, binance];
 
 const LogosScroll = () => {
   return (
@@ -25,7 +25,7 @@ const LogosScroll = () => {
           display: "flex",
           gap: "50px",
         }}
-        animate={{ x: ["0%", "-50%"] }} // scroll left
+        animate={{ x: ["0%", "-49%"] }} // scroll left
         transition={{
           x: { repeat: Infinity, repeatType: "loop", duration: 25, ease: "linear" },
         }}
